@@ -1,0 +1,32 @@
+name: 缺陷报告
+description: 记录复现步骤、期望行为与回归范围
+title: "[Bug] "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 添加商品到购物袋
+        2. 输入优惠码
+        3. 描述出现的问题
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望与实际行为
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 环境
+      placeholder: 操作系统、浏览器版本、桌面或移动端
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据与回归范围
+      description: 可附截图或测试输出；不要上传密钥、真实订单或个人资料。

@@ -1,0 +1,41 @@
+name: 功能需求
+description: 从需求到验收演示 SDLC
+title: "[Feature] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 用户目标
+      description: 说明谁需要什么能力，以及业务价值。
+      placeholder: 作为购物者，我希望看到距离包邮还差多少钱，方便决定是否加购。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收条件
+      description: 写出可以客观验证的成功路径和边界。
+      placeholder: |
+        - 优惠后商品金额 ¥198.99 时提示还差 ¥0.01
+        - ¥199.00 时提示已包邮
+        - 优惠码变化后差额同步更新
+        - 空购物袋不显示包邮进度
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 执行边界
+      value: |
+        仅修改本 demo；保持模拟交易，不接入真实支付或客户数据。
+        开发前等待用户确认需求；最终验收和合并由用户决定。
+        不变更凭证、权限、其他仓库或既有任务。
+    validations:
+      required: true
+  - type: checkboxes
+    id: human-gates
+    attributes:
+      label: 人工确认节点
+      options:
+        - label: 我理解需求沟通与最终验收必须由用户真实确认，自动化不能代替。
+          required: true
